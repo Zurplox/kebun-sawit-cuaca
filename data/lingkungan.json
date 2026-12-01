@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:18+08:00",
+  "updated_at": "2026-12-01T20:04+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -41,16 +41,16 @@
     "map_google": "https://www.google.com/maps?q=2.1949,101.3642"
   },
   "air": {
-    "us_aqi": 21,
-    "pm2_5": 2.0,
-    "pm10": 2.0,
+    "us_aqi": 36,
+    "pm2_5": 5.8,
+    "pm10": 5.9,
     "category": "Baik",
     "color": "green",
-    "aod": 0.14,
+    "aod": 0.18,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.3,
+    "uv": 0.0,
     "uv_cat": "rendah"
   },
   "flood": {
