@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:28+08:00",
+  "updated_at": "2026-12-07T12:27+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -19,7 +19,7 @@
       "confidence": "n",
       "frp": "3.35"
     },
-    "count_within": 1,
+    "count_within": 2,
     "scanned_days": 5,
     "points": [
       {
@@ -30,6 +30,15 @@
         "sat": "N20",
         "confidence": "n",
         "frp": "3.35"
+      },
+      {
+        "lat": 0.4424,
+        "lon": 101.8901,
+        "km": 42.4,
+        "acq": "2026-12-06",
+        "sat": "N20",
+        "confidence": "n",
+        "frp": "2.08"
       }
     ],
     "weather_risk": {
@@ -51,23 +60,23 @@
     "map_google": "https://www.google.com/maps?q=0.443,101.8924"
   },
   "air": {
-    "us_aqi": 51,
-    "pm2_5": 4.5,
-    "pm10": 4.5,
+    "us_aqi": 53,
+    "pm2_5": 8.1,
+    "pm10": 8.3,
     "category": "Sedang",
     "color": "gold",
-    "aod": 0.32,
+    "aod": 0.35,
     "dust": 0,
     "haze": "berkabut tipis",
     "haze_color": "gold",
-    "uv": 0.0,
-    "uv_cat": "rendah"
+    "uv": 7.8,
+    "uv_cat": "tinggi"
   },
   "flood": {
     "river_discharge": 996.7,
     "unit": "m3/s",
     "trend": "turun",
-    "peak_next3": 1060.7,
+    "peak_next3": 1065.6,
     "baseline": 1344.9,
     "ratio_pct": 74,
     "status": "Normal",
