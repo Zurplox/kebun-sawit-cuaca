@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:44+08:00",
+  "updated_at": "2026-12-08T16:28+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -35,7 +35,7 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 95
+      "humidity": 96
     },
     "sipongi": {
       "status": "bahaya",
@@ -376,16 +376,16 @@
     "map_google": "https://www.google.com/maps?q=0.4424,101.8901"
   },
   "air": {
-    "us_aqi": 48,
-    "pm2_5": 4.2,
-    "pm10": 4.2,
+    "us_aqi": 42,
+    "pm2_5": 13.6,
+    "pm10": 13.8,
     "category": "Baik",
     "color": "green",
-    "aod": 0.3,
+    "aod": 0.32,
     "dust": 0,
     "haze": "berkabut tipis",
     "haze_color": "gold",
-    "uv": 0.3,
+    "uv": 2.5,
     "uv_cat": "rendah"
   },
   "flood": {
