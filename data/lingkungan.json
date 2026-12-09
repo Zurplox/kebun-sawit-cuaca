@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:35+08:00",
+  "updated_at": "2026-12-09T15:50+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -35,7 +35,7 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 92
+      "humidity": 93
     },
     "sipongi": {
       "status": "bahaya",
@@ -377,15 +377,15 @@
   },
   "air": {
     "us_aqi": 54,
-    "pm2_5": 7.1,
-    "pm10": 7.2,
+    "pm2_5": 13.2,
+    "pm10": 13.6,
     "category": "Sedang",
     "color": "gold",
-    "aod": 0.36,
+    "aod": 0.48,
     "dust": 0,
     "haze": "berkabut tipis",
     "haze_color": "gold",
-    "uv": 0.0,
+    "uv": 2.3,
     "uv_cat": "rendah"
   },
   "flood": {
