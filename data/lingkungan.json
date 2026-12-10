@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:50+08:00",
+  "updated_at": "2026-12-10T09:42+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -35,366 +35,41 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 93
+      "humidity": 92
     },
     "sipongi": {
-      "status": "bahaya",
+      "status": "tidak tersedia",
+      "note": "SiPongi+ tidak menyediakan endpoint publik dan sumber pengganti juga gagal dibaca",
       "warn_km": 50,
-      "nearest": {
-        "km": 7.7,
-        "dir": "timur laut",
-        "lat": 0.86,
-        "lon": 102.02,
-        "place": "Siak, Riau",
-        "acq": "2023-03-26",
-        "sat": "BMKG",
-        "confidence": null,
-        "frp": null,
-        "src": "BMKG"
-      },
-      "count_within": 39,
-      "total_points": 246,
-      "points": [
-        {
-          "lat": 0.86,
-          "lon": 102.02,
-          "km": 7.7,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.88,
-          "lon": 102.02,
-          "km": 9.3,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.88,
-          "lon": 102.06,
-          "km": 12.6,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.0,
-          "lon": 101.84,
-          "km": 24.8,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.82,
-          "lon": 102.2,
-          "km": 26.0,
-          "conf": null,
-          "date": "2023-04-04",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.04,
-          "lon": 102.06,
-          "km": 27.0,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.04,
-          "lon": 102.08,
-          "km": 28.0,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.68,
-          "lon": 102.18,
-          "km": 28.2,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.04,
-          "lon": 102.1,
-          "km": 29.0,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.02,
-          "lon": 101.8,
-          "km": 29.3,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.66,
-          "lon": 102.18,
-          "km": 29.4,
-          "conf": null,
-          "date": "2023-03-12",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.68,
-          "lon": 102.2,
-          "km": 30.1,
-          "conf": null,
-          "date": "2023-03-12",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.04,
-          "lon": 101.8,
-          "km": 31.0,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.66,
-          "lon": 102.2,
-          "km": 31.2,
-          "conf": null,
-          "date": "2023-03-09",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.1,
-          "lon": 101.96,
-          "km": 31.6,
-          "conf": null,
-          "date": "2023-04-12",
-          "name": "KAB. BENGKALIS"
-        },
-        {
-          "lat": 1.06,
-          "lon": 102.12,
-          "km": 32.1,
-          "conf": null,
-          "date": "2023-03-24",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.82,
-          "lon": 102.26,
-          "km": 32.7,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.66,
-          "lon": 102.22,
-          "km": 33.1,
-          "conf": null,
-          "date": "2023-03-09",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.1,
-          "lon": 102.06,
-          "km": 33.3,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. BENGKALIS"
-        },
-        {
-          "lat": 0.88,
-          "lon": 102.26,
-          "km": 33.4,
-          "conf": null,
-          "date": "2023-03-29",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.68,
-          "lon": 102.24,
-          "km": 34.0,
-          "conf": null,
-          "date": "2023-03-12",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.9,
-          "lon": 102.26,
-          "km": 34.0,
-          "conf": null,
-          "date": "2023-03-09",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.08,
-          "lon": 102.12,
-          "km": 34.0,
-          "conf": null,
-          "date": "2023-03-18",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.82,
-          "lon": 102.28,
-          "km": 34.9,
-          "conf": null,
-          "date": "2023-03-29",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.1,
-          "lon": 102.1,
-          "km": 34.9,
-          "conf": null,
-          "date": "2023-03-22",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.66,
-          "lon": 102.24,
-          "km": 35.0,
-          "conf": null,
-          "date": "2023-03-09",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.16,
-          "lon": 102.06,
-          "km": 39.7,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. BENGKALIS"
-        },
-        {
-          "lat": 0.54,
-          "lon": 102.2,
-          "km": 40.2,
-          "conf": null,
-          "date": "2023-03-29",
-          "name": "KAB. PELALAWAN"
-        },
-        {
-          "lat": 0.84,
-          "lon": 101.6,
-          "km": 40.8,
-          "conf": null,
-          "date": "2023-04-04",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.86,
-          "lon": 101.6,
-          "km": 41.0,
-          "conf": null,
-          "date": "2023-04-04",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 1.16,
-          "lon": 102.1,
-          "km": 41.1,
-          "conf": null,
-          "date": "2023-03-22",
-          "name": "KAB. BENGKALIS"
-        },
-        {
-          "lat": 0.54,
-          "lon": 102.22,
-          "km": 41.7,
-          "conf": null,
-          "date": "2023-03-29",
-          "name": "KAB. PELALAWAN"
-        },
-        {
-          "lat": 1.08,
-          "lon": 101.7,
-          "km": 41.7,
-          "conf": null,
-          "date": "2023-03-20",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.48,
-          "lon": 102.18,
-          "km": 44.3,
-          "conf": null,
-          "date": "2023-04-12",
-          "name": "KAB. PELALAWAN"
-        },
-        {
-          "lat": 0.42,
-          "lon": 102.02,
-          "km": 44.4,
-          "conf": null,
-          "date": "2023-03-22",
-          "name": "KAB. PELALAWAN"
-        },
-        {
-          "lat": 1.06,
-          "lon": 101.64,
-          "km": 45.3,
-          "conf": null,
-          "date": "2023-03-26",
-          "name": "KAB. SIAK"
-        },
-        {
-          "lat": 0.5,
-          "lon": 102.24,
-          "km": 46.5,
-          "conf": null,
-          "date": "2023-05-03",
-          "name": "KAB. PELALAWAN"
-        },
-        {
-          "lat": 1.16,
-          "lon": 101.68,
-          "km": 49.8,
-          "conf": null,
-          "date": "2023-03-16",
-          "name": "KAB. BENGKALIS"
-        },
-        {
-          "lat": 0.64,
-          "lon": 102.38,
-          "km": 50.0,
-          "conf": null,
-          "date": "2023-03-22",
-          "name": "KAB. SIAK"
-        }
-      ],
-      "source_url": "https://datacuaca.bmkg.go.id/arcgis/rest/services/production/geohotspot/MapServer/0/query?where=1%3D1&geometry=100.9662,-0.1843,102.9662,1.8157&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=json",
-      "source_label": "BMKG GeoHotspot"
+      "nearest": null,
+      "count_within": 0,
+      "points": [],
+      "total_points": 0,
+      "source_label": null
     },
-    "primary_src": "FIRMS",
     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z",
     "map_google": "https://www.google.com/maps?q=0.4424,101.8901"
   },
   "air": {
-    "us_aqi": 54,
-    "pm2_5": 13.2,
-    "pm10": 13.6,
+    "us_aqi": 56,
+    "pm2_5": 8.0,
+    "pm10": 8.1,
     "category": "Sedang",
     "color": "gold",
-    "aod": 0.48,
+    "aod": 0.28,
     "dust": 0,
-    "haze": "berkabut tipis",
-    "haze_color": "gold",
-    "uv": 2.3,
+    "haze": "cerah",
+    "haze_color": "green",
+    "uv": 1.2,
     "uv_cat": "rendah"
   },
   "flood": {
-    "river_discharge": 866.0,
+    "river_discharge": 844.3,
     "unit": "m3/s",
     "trend": "turun",
-    "peak_next3": 844.3,
-    "baseline": 1173.9,
-    "ratio_pct": 74,
+    "peak_next3": 819.4,
+    "baseline": 1038.9,
+    "ratio_pct": 81,
     "status": "Normal",
     "map": "https://sites.research.google/floods/l/0.816/101.966/9"
   },
@@ -405,55 +80,48 @@
     "km": 69,
     "dir": "timur laut",
     "high": {
-      "h": 2.17,
+      "h": 2.18,
       "time": "09:00"
     },
     "low": {
-      "h": -0.7,
+      "h": -0.64,
       "time": "16:00"
     },
     "extremes": [
       {
         "type": "surut",
-        "h": -0.22,
+        "h": -0.27,
         "time": "03:00"
       },
       {
         "type": "pasang",
-        "h": 2.17,
+        "h": 2.18,
         "time": "09:00"
       },
       {
         "type": "surut",
-        "h": -0.7,
+        "h": -0.64,
         "time": "16:00"
       },
       {
         "type": "pasang",
         "h": 1.21,
-        "time": "21:00"
+        "time": "22:00"
       }
     ],
     "daily": [
       {
-        "date": "2026-12-09",
-        "high": 2.17,
-        "high_time": "09:00",
-        "low": -0.7,
-        "low_time": "16:00"
-      },
-      {
         "date": "2026-12-10",
-        "high": 2.17,
+        "high": 2.18,
         "high_time": "09:00",
-        "low": -0.65,
+        "low": -0.64,
         "low_time": "16:00"
       },
       {
         "date": "2026-12-11",
         "high": 2.09,
         "high_time": "10:00",
-        "low": -0.63,
+        "low": -0.62,
         "low_time": "17:00"
       },
       {
@@ -461,79 +129,78 @@
         "high": 2.04,
         "high_time": "10:00",
         "low": -0.51,
-        "low_time": "17:00"
+        "low_time": "18:00"
       },
       {
         "date": "2026-12-13",
-        "high": 1.92,
+        "high": 1.91,
         "high_time": "11:00",
-        "low": -0.4,
+        "low": -0.41,
         "low_time": "18:00"
       },
       {
         "date": "2026-12-14",
-        "high": 1.86,
+        "high": 1.85,
         "high_time": "11:00",
-        "low": -0.33,
+        "low": -0.31,
         "low_time": "18:00"
       },
       {
         "date": "2026-12-15",
-        "high": 1.66,
+        "high": 1.7,
         "high_time": "12:00",
         "low": -0.3,
         "low_time": "19:00"
       },
       {
         "date": "2026-12-16",
-        "high": 1.5,
+        "high": 1.48,
         "high_time": "12:00",
-        "low": -0.22,
+        "low": -0.24,
         "low_time": "20:00"
       },
       {
         "date": "2026-12-17",
-        "high": 1.33,
+        "high": 1.35,
         "high_time": "01:00",
         "low": -0.25,
         "low_time": "20:00"
       },
       {
         "date": "2026-12-18",
-        "high": 1.27,
+        "high": 1.24,
         "high_time": "02:00",
-        "low": 0.6,
-        "low_time": "06:00"
+        "low": -0.24,
+        "low_time": "21:00"
       },
       {
         "date": "2026-12-19",
-        "high": 1.45,
-        "high_time": "04:00",
-        "low": -0.12,
-        "low_time": "11:00",
-        "est": true
+        "high": 1.36,
+        "high_time": "03:00",
+        "low": 0.41,
+        "low_time": "00:00"
       },
       {
         "date": "2026-12-20",
-        "high": 1.67,
+        "high": 1.65,
         "high_time": "05:30",
-        "low": -0.28,
+        "low": -0.27,
         "low_time": "12:00",
         "est": true
       },
       {
         "date": "2026-12-21",
-        "high": 1.92,
+        "high": 1.91,
         "high_time": "06:30",
-        "low": -0.47,
+        "low": -0.46,
         "low_time": "13:00",
         "est": true
       },
       {
         "date": "2026-12-22",
-        "high": 2.18,
+        "high": 2.17,
         "high_time": "07:30",
-        "low": -0.65,
+        "low": -0.64,
         "low_time": "14:00",
         "est": true
       },
@@ -541,13 +208,13 @@
         "date": "2026-12-23",
         "high": 2.4,
         "high_time": "08:00",
-        "low": -0.77,
+        "low": -0.76,
         "low_time": "15:00",
         "est": true
       },
       {
         "date": "2026-12-24",
-        "high": 2.55,
+        "high": 2.56,
         "high_time": "09:00",
         "low": -0.83,
         "low_time": "15:30",
@@ -555,56 +222,56 @@
       },
       {
         "date": "2026-12-25",
-        "high": 2.61,
+        "high": 2.62,
         "high_time": "09:30",
-        "low": -0.82,
+        "low": -0.83,
         "low_time": "16:30",
         "est": true
       },
       {
         "date": "2026-12-26",
-        "high": 2.56,
+        "high": 2.57,
         "high_time": "10:30",
-        "low": -0.77,
+        "low": -0.78,
         "low_time": "17:00",
         "est": true
       },
       {
         "date": "2026-12-27",
-        "high": 2.41,
+        "high": 2.43,
         "high_time": "11:00",
-        "low": -0.67,
+        "low": -0.69,
         "low_time": "17:30",
         "est": true
       },
       {
         "date": "2026-12-28",
-        "high": 2.16,
+        "high": 2.17,
         "high_time": "12:00",
-        "low": -0.58,
+        "low": -0.59,
         "low_time": "05:30",
         "est": true
       },
       {
         "date": "2026-12-29",
-        "high": 1.86,
+        "high": 1.87,
         "high_time": "12:30",
-        "low": -0.49,
+        "low": -0.5,
         "low_time": "06:00",
         "est": true
       },
       {
         "date": "2026-12-30",
-        "high": 1.51,
+        "high": 1.52,
         "high_time": "13:30",
-        "low": -0.34,
+        "low": -0.35,
         "low_time": "07:00",
         "est": true
       },
       {
         "date": "2026-12-31",
         "high": 1.43,
-        "high_time": "02:00",
+        "high_time": "01:30",
         "low": -0.18,
         "low_time": "08:00",
         "est": true
@@ -619,17 +286,17 @@
       },
       {
         "date": "2027-01-02",
-        "high": 1.42,
+        "high": 1.41,
         "high_time": "04:00",
-        "low": -0.02,
+        "low": -0.01,
         "low_time": "11:00",
         "est": true
       },
       {
         "date": "2027-01-03",
-        "high": 1.5,
+        "high": 1.49,
         "high_time": "05:30",
-        "low": -0.11,
+        "low": -0.09,
         "low_time": "12:30",
         "est": true
       },
@@ -637,7 +304,7 @@
         "date": "2027-01-04",
         "high": 1.64,
         "high_time": "06:30",
-        "low": -0.24,
+        "low": -0.22,
         "low_time": "13:30",
         "est": true
       },
@@ -645,7 +312,7 @@
         "date": "2027-01-05",
         "high": 1.79,
         "high_time": "07:30",
-        "low": -0.35,
+        "low": -0.34,
         "low_time": "14:30",
         "est": true
       },
@@ -653,16 +320,24 @@
         "date": "2027-01-06",
         "high": 1.93,
         "high_time": "08:00",
-        "low": -0.45,
+        "low": -0.44,
         "low_time": "15:00",
         "est": true
       },
       {
         "date": "2027-01-07",
-        "high": 2.03,
+        "high": 2.04,
         "high_time": "08:30",
-        "low": -0.52,
+        "low": -0.51,
         "low_time": "15:30",
+        "est": true
+      },
+      {
+        "date": "2027-01-08",
+        "high": 2.1,
+        "high_time": "09:30",
+        "low": -0.57,
+        "low_time": "16:00",
         "est": true
       }
     ],
