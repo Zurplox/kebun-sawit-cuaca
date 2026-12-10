@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:42+08:00",
+  "updated_at": "2026-12-10T19:27+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -35,7 +35,7 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 92
+      "humidity": 93
     },
     "sipongi": {
       "status": "tidak tersedia",
@@ -52,15 +52,15 @@
   },
   "air": {
     "us_aqi": 56,
-    "pm2_5": 8.0,
-    "pm10": 8.1,
+    "pm2_5": 9.5,
+    "pm10": 10.0,
     "category": "Sedang",
     "color": "gold",
-    "aod": 0.28,
+    "aod": 0.32,
     "dust": 0,
-    "haze": "cerah",
-    "haze_color": "green",
-    "uv": 1.2,
+    "haze": "berkabut tipis",
+    "haze_color": "gold",
+    "uv": 0.0,
     "uv_cat": "rendah"
   },
   "flood": {
