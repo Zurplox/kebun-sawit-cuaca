@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:13+08:00",
+  "updated_at": "2026-12-12T12:28+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -9,15 +9,15 @@
     "status": "aman",
     "warn_km": 50,
     "nearest": {
-      "km": 58.3,
-      "dir": "barat",
-      "lat": 0.7164,
-      "lon": 101.4511,
-      "place": "Minas, Riau",
-      "acq": "2026-12-07",
+      "km": 109.7,
+      "dir": "barat laut",
+      "lat": 1.6721,
+      "lon": 101.4764,
+      "place": "Dumai Timur, Riau",
+      "acq": "2026-12-11",
       "sat": "N20",
       "confidence": "n",
-      "frp": "1.32"
+      "frp": "3.57"
     },
     "count_within": 0,
     "scanned_days": 5,
@@ -25,7 +25,7 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 92
+      "humidity": 96
     },
     "sipongi": {
       "status": "tidak tersedia",
@@ -38,28 +38,28 @@
       "source_label": null
     },
     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z",
-    "map_google": "https://www.google.com/maps?q=0.7164,101.4511"
+    "map_google": "https://www.google.com/maps?q=1.6721,101.4764"
   },
   "air": {
-    "us_aqi": 47,
-    "pm2_5": 11.1,
-    "pm10": 11.3,
+    "us_aqi": 40,
+    "pm2_5": 4.5,
+    "pm10": 5.2,
     "category": "Baik",
     "color": "green",
-    "aod": 0.19,
+    "aod": 0.27,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.0,
-    "uv_cat": "rendah"
+    "uv": 8.5,
+    "uv_cat": "sangat tinggi"
   },
   "flood": {
-    "river_discharge": 819.4,
+    "river_discharge": 786.0,
     "unit": "m3/s",
-    "trend": "turun",
-    "peak_next3": 786.0,
-    "baseline": 996.7,
-    "ratio_pct": 82,
+    "trend": "stabil",
+    "peak_next3": 780.6,
+    "baseline": 994.4,
+    "ratio_pct": 79,
     "status": "Normal",
     "map": "https://sites.research.google/floods/l/0.816/101.966/9"
   },
@@ -70,43 +70,36 @@
     "km": 69,
     "dir": "timur laut",
     "high": {
-      "h": 2.11,
+      "h": 2.07,
       "time": "10:00"
     },
     "low": {
-      "h": -0.61,
-      "time": "17:00"
+      "h": -0.48,
+      "time": "18:00"
     },
     "extremes": [
       {
         "type": "surut",
-        "h": -0.34,
+        "h": -0.29,
         "time": "04:00"
       },
       {
         "type": "pasang",
-        "h": 2.11,
+        "h": 2.07,
         "time": "10:00"
       },
       {
         "type": "surut",
-        "h": -0.61,
-        "time": "17:00"
+        "h": -0.48,
+        "time": "18:00"
       },
       {
         "type": "pasang",
-        "h": 1.23,
+        "h": 1.26,
         "time": "22:00"
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-11",
-        "high": 2.11,
-        "high_time": "10:00",
-        "low": -0.61,
-        "low_time": "17:00"
-      },
       {
         "date": "2026-12-12",
         "high": 2.07,
@@ -197,7 +190,7 @@
         "date": "2026-12-24",
         "high": 2.54,
         "high_time": "09:00",
-        "low": -0.81,
+        "low": -0.82,
         "low_time": "15:30",
         "est": true
       },
@@ -227,7 +220,7 @@
       },
       {
         "date": "2026-12-28",
-        "high": 2.19,
+        "high": 2.18,
         "high_time": "12:00",
         "low": -0.6,
         "low_time": "05:30",
@@ -243,7 +236,7 @@
       },
       {
         "date": "2026-12-30",
-        "high": 1.54,
+        "high": 1.53,
         "high_time": "13:30",
         "low": -0.37,
         "low_time": "07:00",
@@ -275,7 +268,7 @@
       },
       {
         "date": "2027-01-03",
-        "high": 1.48,
+        "high": 1.49,
         "high_time": "05:30",
         "low": -0.08,
         "low_time": "12:30",
@@ -293,7 +286,7 @@
         "date": "2027-01-05",
         "high": 1.78,
         "high_time": "07:30",
-        "low": -0.32,
+        "low": -0.33,
         "low_time": "14:30",
         "est": true
       },
@@ -309,7 +302,7 @@
         "date": "2027-01-07",
         "high": 2.02,
         "high_time": "08:30",
-        "low": -0.49,
+        "low": -0.5,
         "low_time": "15:30",
         "est": true
       },
@@ -327,6 +320,14 @@
         "high_time": "10:00",
         "low": -0.6,
         "low_time": "16:30",
+        "est": true
+      },
+      {
+        "date": "2027-01-10",
+        "high": 2.11,
+        "high_time": "10:30",
+        "low": -0.63,
+        "low_time": "17:00",
         "est": true
       }
     ],
