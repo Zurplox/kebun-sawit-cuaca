@@ -1,41 +1,31 @@
 {
-  "updated_at": "2026-12-18T01:18+08:00",
+  "updated_at": "2026-12-18T10:37+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
     "name": "Kebun Sawit (Rawang Air Putih)"
   },
   "fire": {
-    "status": "waspada",
+    "status": "aman",
     "warn_km": 50,
     "nearest": {
-      "km": 42.4,
-      "dir": "selatan",
-      "lat": 0.4416,
-      "lon": 101.8918,
-      "place": "Pangkalan Kerinci, Riau",
-      "acq": "2026-12-13",
+      "km": 161.0,
+      "dir": "barat laut",
+      "lat": 1.6819,
+      "lon": 100.8052,
+      "place": "Bangko Pusako, Riau",
+      "acq": "2026-12-14",
       "sat": "N20",
       "confidence": "n",
-      "frp": "1.07"
+      "frp": "0.4"
     },
-    "count_within": 1,
+    "count_within": 0,
     "scanned_days": 5,
-    "points": [
-      {
-        "lat": 0.4416,
-        "lon": 101.8918,
-        "km": 42.4,
-        "acq": "2026-12-13",
-        "sat": "N20",
-        "confidence": "n",
-        "frp": "1.07"
-      }
-    ],
+    "points": [],
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 94
+      "humidity": 92
     },
     "sipongi": {
       "status": "tidak tersedia",
@@ -48,26 +38,26 @@
       "source_label": null
     },
     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z",
-    "map_google": "https://www.google.com/maps?q=0.4416,101.8918"
+    "map_google": "https://www.google.com/maps?q=1.6819,100.8052"
   },
   "air": {
-    "us_aqi": 23,
-    "pm2_5": 6.8,
-    "pm10": 7.4,
+    "us_aqi": 26,
+    "pm2_5": 5.3,
+    "pm10": 6.4,
     "category": "Baik",
     "color": "green",
-    "aod": 0.13,
+    "aod": 0.11,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.0,
-    "uv_cat": "rendah"
+    "uv": 3.8,
+    "uv_cat": "sedang"
   },
   "flood": {
     "river_discharge": 806.2,
     "unit": "m3/s",
     "trend": "naik",
-    "peak_next3": 938.7,
+    "peak_next3": 1051.0,
     "baseline": 810.0,
     "ratio_pct": 100,
     "status": "Normal",
