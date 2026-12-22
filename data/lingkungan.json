@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:24+08:00",
+  "updated_at": "2026-12-22T12:04+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -25,7 +25,7 @@
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 90
+      "humidity": 92
     },
     "sipongi": {
       "status": "tidak tersedia",
@@ -41,17 +41,17 @@
     "map_google": "https://www.google.com/maps?q=1.3723,101.2226"
   },
   "air": {
-    "us_aqi": 29,
-    "pm2_5": 2.4,
-    "pm10": 2.5,
-    "category": "Baik",
-    "color": "green",
-    "aod": 0.14,
+    "us_aqi": 52,
+    "pm2_5": 8.0,
+    "pm10": 9.9,
+    "category": "Sedang",
+    "color": "gold",
+    "aod": 0.16,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.0,
-    "uv_cat": "rendah"
+    "uv": 7.5,
+    "uv_cat": "tinggi"
   },
   "flood": {
     "river_discharge": 1344.9,
