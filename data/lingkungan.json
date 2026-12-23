@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:31+08:00",
+  "updated_at": "2026-12-24T02:08+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -41,26 +41,26 @@
     "map_google": "https://www.google.com/maps?q=0.8471,101.39"
   },
   "air": {
-    "us_aqi": 35,
-    "pm2_5": 3.1,
-    "pm10": 3.3,
+    "us_aqi": 25,
+    "pm2_5": 1.5,
+    "pm10": 1.7,
     "category": "Baik",
     "color": "green",
-    "aod": 0.09,
+    "aod": 0.11,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 2.3,
+    "uv": 0.0,
     "uv_cat": "rendah"
   },
   "flood": {
-    "river_discharge": 1212.4,
+    "river_discharge": 1193.0,
     "unit": "m3/s",
     "trend": "stabil",
-    "peak_next3": 1190.2,
-    "baseline": 989.8,
-    "ratio_pct": 122,
-    "status": "Agak tinggi",
+    "peak_next3": 1184.8,
+    "baseline": 1058.2,
+    "ratio_pct": 113,
+    "status": "Normal",
     "map": "https://sites.research.google/floods/l/0.816/101.966/9"
   },
   "tide": {
@@ -70,118 +70,110 @@
     "km": 52,
     "dir": "timur laut",
     "high": {
-      "h": 3.64,
-      "time": "08:00"
+      "h": 3.81,
+      "time": "09:00"
     },
     "low": {
-      "h": 0.53,
-      "time": "15:00"
+      "h": 0.39,
+      "time": "16:00"
     },
     "datum_offset_m": 1.27,
     "extremes": [
       {
         "type": "surut",
-        "h": 1.02,
-        "time": "02:00"
+        "h": 1.05,
+        "time": "03:00"
       },
       {
         "type": "pasang",
-        "h": 3.64,
-        "time": "08:00"
+        "h": 3.81,
+        "time": "09:00"
       },
       {
         "type": "surut",
-        "h": 0.53,
-        "time": "15:00"
+        "h": 0.39,
+        "time": "16:00"
       },
       {
         "type": "pasang",
-        "h": 2.46,
+        "h": 2.56,
         "time": "21:00"
       }
     ],
     "daily": [
       {
-        "date": "2026-12-23",
-        "high": 3.64,
-        "high_time": "08:00",
-        "low": 0.53,
-        "low_time": "15:00"
-      },
-      {
         "date": "2026-12-24",
-        "high": 3.82,
+        "high": 3.81,
         "high_time": "09:00",
-        "low": 0.38,
+        "low": 0.39,
         "low_time": "16:00"
       },
       {
         "date": "2026-12-25",
         "high": 3.89,
         "high_time": "09:00",
-        "low": 0.33,
+        "low": 0.34,
         "low_time": "17:00"
       },
       {
         "date": "2026-12-26",
-        "high": 3.87,
+        "high": 3.88,
         "high_time": "10:00",
-        "low": 0.41,
+        "low": 0.4,
         "low_time": "18:00"
       },
       {
         "date": "2026-12-27",
-        "high": 3.71,
+        "high": 3.73,
         "high_time": "11:00",
-        "low": 0.44,
+        "low": 0.49,
         "low_time": "18:00"
       },
       {
         "date": "2026-12-28",
         "high": 3.45,
         "high_time": "11:00",
-        "low": 0.58,
+        "low": 0.65,
         "low_time": "19:00"
       },
       {
         "date": "2026-12-29",
-        "high": 3.09,
+        "high": 3.13,
         "high_time": "12:00",
-        "low": 0.78,
+        "low": 0.77,
         "low_time": "19:00"
       },
       {
         "date": "2026-12-30",
         "high": 2.78,
         "high_time": "13:00",
-        "low": 0.94,
+        "low": 0.93,
         "low_time": "08:00"
       },
       {
         "date": "2026-12-31",
         "high": 2.73,
         "high_time": "01:00",
-        "low": 1.04,
+        "low": 1.06,
         "low_time": "08:00"
       },
       {
         "date": "2027-01-01",
-        "high": 2.71,
+        "high": 2.72,
         "high_time": "03:00",
-        "low": 2.08,
-        "low_time": "06:00"
+        "low": 1.16,
+        "low_time": "10:00"
       },
       {
         "date": "2027-01-02",
-        "high": 2.76,
-        "high_time": "04:00",
-        "low": 1.24,
-        "low_time": "11:00",
-        "est": true
+        "high": 2.78,
+        "high_time": "05:00",
+        "low": 1.76,
+        "low_time": "00:00"
       },
       {
         "date": "2027-01-03",
-        "high": 2.81,
+        "high": 2.82,
         "high_time": "05:00",
         "low": 1.19,
         "low_time": "12:30",
@@ -191,7 +183,7 @@
         "date": "2027-01-04",
         "high": 2.94,
         "high_time": "06:30",
-        "low": 1.08,
+        "low": 1.09,
         "low_time": "13:30",
         "est": true
       },
@@ -199,7 +191,7 @@
         "date": "2027-01-05",
         "high": 3.08,
         "high_time": "07:30",
-        "low": 0.97,
+        "low": 0.98,
         "low_time": "14:30",
         "est": true
       },
@@ -253,15 +245,15 @@
       },
       {
         "date": "2027-01-12",
-        "high": 3.23,
+        "high": 3.22,
         "high_time": "11:30",
-        "low": 0.64,
+        "low": 0.63,
         "low_time": "18:00",
         "est": true
       },
       {
         "date": "2027-01-13",
-        "high": 3.06,
+        "high": 3.05,
         "high_time": "12:00",
         "low": 0.68,
         "low_time": "18:30",
@@ -277,7 +269,7 @@
       },
       {
         "date": "2027-01-15",
-        "high": 2.92,
+        "high": 2.91,
         "high_time": "01:00",
         "low": 0.91,
         "low_time": "19:30",
@@ -287,7 +279,7 @@
         "date": "2027-01-16",
         "high": 2.92,
         "high_time": "02:00",
-        "low": 1.08,
+        "low": 1.07,
         "low_time": "20:30",
         "est": true
       },
@@ -303,7 +295,7 @@
         "date": "2027-01-18",
         "high": 3.0,
         "high_time": "04:30",
-        "low": 1.2,
+        "low": 1.19,
         "low_time": "12:00",
         "est": true
       },
@@ -317,7 +309,7 @@
       },
       {
         "date": "2027-01-20",
-        "high": 3.4,
+        "high": 3.41,
         "high_time": "07:00",
         "low": 0.8,
         "low_time": "14:00",
@@ -327,8 +319,16 @@
         "date": "2027-01-21",
         "high": 3.64,
         "high_time": "08:00",
-        "low": 0.61,
+        "low": 0.62,
         "low_time": "15:00",
+        "est": true
+      },
+      {
+        "date": "2027-01-22",
+        "high": 3.81,
+        "high_time": "09:00",
+        "low": 0.49,
+        "low_time": "15:30",
         "est": true
       }
     ],
