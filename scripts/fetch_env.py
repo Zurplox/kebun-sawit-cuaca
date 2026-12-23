@@ -917,6 +917,7 @@ def fetch_tide(cfg):
     pdays = max(0, min(92, pdays))
     predict_days = int(cfg.get("tide_predict_days", 30) or 30)
     predict_days = max(fdays, min(60, predict_days))
+    datum_offset = float(cfg.get("tide_datum_offset_m", 0.0) or 0.0)
     cands = []
     if cfg.get("tide_lat") is not None and cfg.get("tide_lon") is not None:
         cands.append((cfg["tide_lat"], cfg["tide_lon"],
@@ -934,7 +935,7 @@ def fetch_tide(cfg):
         h = d.get("hourly", {})
         times = h.get("time", [])
         lv = h.get("sea_level_height_msl", [])
-        all_pairs = [(times[i], lv[i]) for i in range(min(len(times), len(lv)))
+        all_pairs = [(times[i], lv[i] + datum_offset) for i in range(min(len(times), len(lv)))
                      if lv[i] is not None]
         if not all_pairs:
             continue
@@ -992,6 +993,7 @@ def fetch_tide(cfg):
                 "dir": bearing_compass(lat, lon, tlat, tlon),
                 "high": {"h": round(hi[1], 2), "time": hi[0][11:16]},
                 "low": {"h": round(lo[1], 2), "time": lo[0][11:16]},
+                "datum_offset_m": datum_offset,
                 "extremes": tide_extremes(pairs),
                 "daily": daily}
     return None

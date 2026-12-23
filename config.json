@@ -31,10 +31,11 @@
     "https://datacuaca.bmkg.go.id/arcgis/rest/services/production/geohotspot/MapServer/0/query?where=1%3D1&geometry={BBOX}&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=json"
   ],
   "sipongi_fallback_label": "BMKG GeoHotspot",
-  "tide_name": "",
-  "tide_lat": null,
-  "tide_lon": null,
+  "tide_name": "Selat Lalang (dekat Desa Lalang)",
+  "tide_lat": 1.0416641,
+  "tide_lon": 102.375015,
   "tide_forecast_days": 16,
   "tide_past_days": 60,
-  "tide_predict_days": 30
+  "tide_predict_days": 30,
+  "tide_datum_offset_m": 1.27
 }
