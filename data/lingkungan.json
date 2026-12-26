@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:01+08:00",
+  "updated_at": "2026-12-26T11:16+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -8,14 +8,24 @@
   "fire": {
     "status": "aman",
     "warn_km": 50,
-    "nearest": null,
+    "nearest": {
+      "km": 64.2,
+      "dir": "barat",
+      "lat": 0.8471,
+      "lon": 101.39,
+      "place": "Minas, Riau",
+      "acq": "2026-12-22",
+      "sat": "N20",
+      "confidence": "n",
+      "frp": "1.47"
+    },
     "count_within": 0,
     "scanned_days": 5,
     "points": [],
     "weather_risk": {
       "level": "rendah",
       "dry_streak": 0,
-      "humidity": 95
+      "humidity": 97
     },
     "sipongi": {
       "status": "tidak tersedia",
@@ -27,26 +37,27 @@
       "total_points": 0,
       "source_label": null
     },
-    "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z"
+    "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z",
+    "map_google": "https://www.google.com/maps?q=0.8471,101.39"
   },
   "air": {
-    "us_aqi": 23,
-    "pm2_5": 2.0,
-    "pm10": 2.1,
+    "us_aqi": 18,
+    "pm2_5": 2.1,
+    "pm10": 2.2,
     "category": "Baik",
     "color": "green",
-    "aod": 0.1,
+    "aod": 0.06,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.0,
+    "uv": 1.4,
     "uv_cat": "rendah"
   },
   "flood": {
     "river_discharge": 1255.0,
     "unit": "m3/s",
     "trend": "stabil",
-    "peak_next3": 1405.0,
+    "peak_next3": 1537.2,
     "baseline": 1193.0,
     "ratio_pct": 105,
     "status": "Normal",
