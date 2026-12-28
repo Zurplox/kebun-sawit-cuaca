@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:29+08:00",
+  "updated_at": "2026-12-28T11:07+08:00",
   "farm": {
     "lat": 0.81573,
     "lon": 101.96621,
@@ -9,15 +9,15 @@
     "status": "aman",
     "warn_km": 50,
     "nearest": {
-      "km": 195.7,
-      "dir": "timur",
-      "lat": 1.2289,
-      "lon": 103.6769,
-      "place": "Western Islands Planning Area, Singapura, Dewan Pengembangan Masyarakat Barat Daya",
-      "acq": "2026-12-24",
+      "km": 193.1,
+      "dir": "barat",
+      "lat": 1.1809,
+      "lon": 100.2682,
+      "place": "Tambusai, Riau",
+      "acq": "2026-12-27",
       "sat": "N20",
       "confidence": "n",
-      "frp": "2.32"
+      "frp": "1.9"
     },
     "count_within": 0,
     "scanned_days": 5,
@@ -38,20 +38,20 @@
       "source_label": null
     },
     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@101.966,0.816,9z",
-    "map_google": "https://www.google.com/maps?q=1.2289,103.6769"
+    "map_google": "https://www.google.com/maps?q=1.1809,100.2682"
   },
   "air": {
     "us_aqi": 18,
-    "pm2_5": 1.6,
-    "pm10": 1.7,
+    "pm2_5": 2.8,
+    "pm10": 3.3,
     "category": "Baik",
     "color": "green",
-    "aod": 0.08,
+    "aod": 0.13,
     "dust": 0,
     "haze": "cerah",
     "haze_color": "green",
-    "uv": 0.0,
-    "uv_cat": "rendah"
+    "uv": 5.5,
+    "uv_cat": "sedang"
   },
   "flood": {
     "river_discharge": 1544.2,
